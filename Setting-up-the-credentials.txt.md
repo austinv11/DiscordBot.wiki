@@ -19,7 +19,7 @@ Optionally, you can also include:
 DO NOT USE YOUR PERSONAL ACCOUNT! THIS ISN'T SECURE
 email=account@site.com
 password=somepassword
-owner_id=84745855399129088
+owner_id=84745855356129088
 secret_key=31967d4f-3370-4602-8a0a-ac2a24e415ce
 server_invite=https://discord.gg/randomlettersandnumbers
 ```
