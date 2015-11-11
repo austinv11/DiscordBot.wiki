@@ -20,4 +20,4 @@ In addition to having many of the standard moderation and command features, this
 ## Running the bot
 In order to run the bot, navigate to the bot's installation folder and find the RUN_BOT.extension file and run it.
 
-**Note for running the bot for the first time**: The bot *will* crash when it starts for the first time, this is *normal*. After it crashes, navigate to the bot's installation folder and find the newly generated ```credentials.txt``` file and edit it following this guide.
+**Note for running the bot for the first time**: The bot *will* crash when it starts for the first time, this is *normal*. After it crashes, navigate to the bot's installation folder and find the newly generated ```credentials.txt``` file and edit it following [this guide](https://github.com/austinv11/DiscordBot/wiki/Setting-up-the-credentials.txt).
