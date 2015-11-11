@@ -2,6 +2,6 @@
 
 **Permission Level**: Default(0)
 
-**Aliases**: plugin, mods, "mod
+**Aliases**: plugin, mods, mod
 
 **Usage**: ```!plugins  [optional: plugin name]```
