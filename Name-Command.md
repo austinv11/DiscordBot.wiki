@@ -1,6 +1,6 @@
 **Description**: Changes the name of the bot
 
-**Permission Level**: Anyone(-1)
+**Permission Level**: Administrator(10)
 
 **Aliases**: nick, nickname
 
