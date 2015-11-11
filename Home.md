@@ -1,7 +1,7 @@
 Welcome to the DiscordBot wiki!
 
 ## About
-This is a chat bot built by [austinv11](https://github.com/austinv11) on [Discord4J](https://github.com/nerd/Discord4J) for Java 8 to be used with the [Discord](https://discordapp.com) chat service. This bot is designed to be feature-packed, highly customizable and extensible.
+This is a chat bot built by [austinv11](https://github.com/austinv11) on [Discord4J](https://github.com/nerd/Discord4J) for Java 8 to be used with the [Discord](https://discordapp.com) chat service. This bot is designed to be feature-packed, highly customizable and extensible. For more details about the features, please look at the [feature list](https://github.com/austinv11/DiscordBot/wiki/Feature-List) page.
 
 ## What makes this bot different from other Discord bots?
 In addition to having many of the standard moderation and command features, this bot also has:
