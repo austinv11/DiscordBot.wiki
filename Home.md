@@ -18,6 +18,6 @@ In addition to having many of the standard moderation and command features, this
 4. Run the installer. (For advanced users who want to see the log, go into your computer's terminal/command prompt and run ```java -jar <INSERT PATH TO INSTALLER>```).
 
 ## Running the bot
-In order to run the bot, navigate to the bot's installation folder and find the RUN_BOT.extension file and run it.
+In order to run the bot, navigate to the bot's installation folder and find the RUN_BOT.extension file and run it. Or run the DiscordBot-VERSION.jar the same way you did for the DiscordBot Installer.
 
 **Note for running the bot for the first time**: The bot *will* crash when it starts for the first time, this is *normal*. After it crashes, navigate to the bot's installation folder and find the newly generated ```credentials.txt``` file and edit it following [this guide](https://github.com/austinv11/DiscordBot/wiki/Setting-up-the-credentials.txt).
