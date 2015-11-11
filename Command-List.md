@@ -1,13 +1,13 @@
 This is the list of commands which come with the bot by default:
-* Evaluate
-* Help
-* Name
-* NLP
-* Permissions
-* Ping
-* Plugins
-* Purge
-* Restart
-* Shrug
-* Uptime
-* Whois
+* [Evaluate](https://github.com/austinv11/DiscordBot/wiki/Evaluate-Command)
+* [Help](https://github.com/austinv11/DiscordBot/wiki/Help-Command)
+* [Name](https://github.com/austinv11/DiscordBot/wiki/Name-Command)
+* [NLP](https://github.com/austinv11/DiscordBot/wiki/NLP-Command)
+* [Permissions](https://github.com/austinv11/DiscordBot/wiki/Permissions-Command)
+* [Ping](https://github.com/austinv11/DiscordBot/wiki/Ping-Command)
+* [Plugins](https://github.com/austinv11/DiscordBot/wiki/Plugins-Command)
+* [Purge](https://github.com/austinv11/DiscordBot/wiki/Purge-Command)
+* [Restart](https://github.com/austinv11/DiscordBot/wiki/Restart-Command)
+* [Shrug](https://github.com/austinv11/DiscordBot/wiki/Shrug-Command)
+* [Uptime](https://github.com/austinv11/DiscordBot/wiki/Uptime-Command)
+* [Whois](https://github.com/austinv11/DiscordBot/wiki/Whois-Command)
