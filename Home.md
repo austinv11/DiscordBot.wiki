@@ -5,10 +5,10 @@ This is a chat bot built by [austinv11](https://github.com/austinv11) on [Discor
 
 ## What makes this bot different from other Discord bots?
 In addition to having many of the standard moderation and command features, this bot also has:
-* It's highly configurable
-* It has a built-in permissions system 
-* It has a web interface (WIP)
-* It is moddable through its plugin system
+* A highly configurable design
+* A built-in permissions system 
+* A web interface (WIP)
+* A plugin system
 * It is cross-platform
 
 ## Installation & Updating
