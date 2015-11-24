@@ -8,7 +8,7 @@ The bot can be configured through the ```config.json``` file. For information ab
 TODO
 
 ## Plugins and Plugin Development
-This bot is unique in that it has a modular plugin system. To use a plugin, all you have to do is download a plugin ([a list of plugins TODO](Plugin-List)) and place it in the bot's ```plugins``` directory. Developing a plugin is also easy, as the system allows for plugins to be programmed in a wide variety of scripting languages, for more information on how to develop a plugin, visit the [Plugin Development page](https://github.com/austinv11/DiscordBot/wiki/Plugin-Development).
+This bot is unique in that it has a modular plugin system. To use a plugin, all you have to do is download a plugin ([a list of plugins](Plugin-List)) and place it in the bot's ```plugins``` directory. Developing a plugin is also easy, as the system allows for plugins to be programmed in a wide variety of scripting languages, for more information on how to develop a plugin, visit the [Plugin Development page](https://github.com/austinv11/DiscordBot/wiki/Plugin-Development).
 
 ## Web Interface
 TODO
