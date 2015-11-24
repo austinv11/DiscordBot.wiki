@@ -71,6 +71,10 @@ The plugin manifest declares required information for the bot to manage. The man
    * ```script```: The relative path to the script to be executed when the event occurs, String
    * ```event_filter```: The name of the event which cause the script to be executed, String
 
+**Inline programming in the manifest:**
+
+In order to dynamically do things in the manifest, inline programming is possible. Within any string, surrounding a code snippet with ```%``` will cause it to be executed as an EMCAScript (JavaScript) script. 
+
 ## APIs
 
 * [CONTEXTTODO](CONTEXT)
