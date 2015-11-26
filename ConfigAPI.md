@@ -1,0 +1,1 @@
+The ```Config``` object is loaded into every script environment in order to allow for the script to read the bot's config file easily. The ```Config``` object's fields resemble that of the actual [Config file](https://github.com/austinv11/DiscordBot/wiki/Config-Options).
