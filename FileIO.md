@@ -16,6 +16,7 @@ FileIO is an api which creates a simple way for a script to do File I/O. While m
 The file handle is an object representing a file and it's data stream.
 
 **Fields:**
+
 |Field|Description|
 |-----|-----------|
 |ioMode|The [IOMode](IOMode) the handle is opened in|
