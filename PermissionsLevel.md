@@ -12,4 +12,4 @@
 |Method|Returns|Description|
 |------|-------|-----------|
 |getLevelForRank(_String_ rank)|_Integer_ level|Gets the level equating to the specified rank|
-|getRankForLevel(_Integer_ level|_String_ rank|Gets the rank equating to the specified permissions level|
+|getRankForLevel(_Integer_ level)|_String_ rank|Gets the rank equating to the specified permissions level|
