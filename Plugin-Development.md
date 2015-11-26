@@ -78,7 +78,7 @@ In order to dynamically do things in the manifest, inline programming is possibl
 ## APIs
 
 * [CONTEXT](CONTEXT)
-* [ConfigTODO](ConfigAPI)
+* [Config](ConfigAPI)
 * [FileIOTODO](FileIO)
 * [IOModeTODO](IOMode)
 * [PermissionsLevelTODO](PermissionsLevel)
