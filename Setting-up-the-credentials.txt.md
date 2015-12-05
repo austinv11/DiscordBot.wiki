@@ -7,7 +7,7 @@ owner_id=null
 secret_key=<Some random combination of numbers and letters>
 server_invite=null
 ```
-In the credentials.txt, the only required values that need to be changed are ```email``` and ```password```. These are pretty self-explanatory, the correspond to the discord account for your bot's email and password, respectively. 
+In the credentials.txt, the only required values that need to be changed are ```email``` and ```password```. These are pretty self-explanatory, they correspond to the discord account for your bot's email and password, respectively. 
 
 Optionally, you can also include: 
 - ```owner_id```: this is the *id* for the owner's account (not username). Providing an owner id gives that account owner permissions for the bot.
