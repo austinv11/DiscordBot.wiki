@@ -16,6 +16,4 @@ TODO
 ## Miscellaneous Features
 **Inviting the bot to a channel**: To invite the bot to a channel, @mention it with the invite url for the channel in a channel where the bot is present, like this: ```@bot https://discord.gg/stuff ```
 
-**Emoticon correction**: If the bot detects someone using ":p" instead of ":P", the bot will correct it.
-
 **Respecting tables**: If the bot detects table disrespect, the bot will remind the chat to respect tables.
